@@ -1,0 +1,13 @@
+{
+    "node_origin": "SUPRANODE00",
+    "generated_at": 1787384979,
+    "total_nodes": 1,
+    "telemetry_records": [
+        {
+            "id": 1,
+            "timestamp": 1787384653,
+            "root_type": "ROOT_B_MSDIN",
+            "payload": "{\n  \"identifier\": \"MSDIN-4096667081\",\n  \"web_url\": \"https://MSDIN-4096667081.supranode00.local/tier/upward\",\n  \"tel_url\": \"tel:+14096667081;ext=tier\",\n  \"electronegative_encoding\": \"\\x68\\x74\\x74\\x70\\x73\\x3a\\x2f\\x2f\\x4d\\x53\\x44\\x49\\x4e\\x2d\\x34\\x30\\x39\\x36\\x36\\x36\\x37\\x30\\x38\\x31\\x2e\\x73\\x75\\x70\\x72\\x61\n\\x6e\\x6f\\x64\\x65\\x30\\x30\\x2e\\x6c\\x6f\\x63\\x61\\x6c\\x2f\\x74\\x69\\x65\\x72\\x2f\\x75\\x70\\x77\\x61\\x72\\x64\",\n  \"tier\": \"upward_stacked_side_attached\",\n  \"status\": \"active\"\n}"
+        }
+    ]
+}
